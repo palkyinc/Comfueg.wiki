@@ -62,7 +62,7 @@ ___
 
 ## Habilitar Firewall
 27. `sudo sh /media/proyectos/Comfueg/docker/install-awall.sh`
-> **NOTA: Presionar ENTER cuando solicite ***"Press RETURN"*** para la configuración inicial.**  
+> **NOTA: Presionar `enter` cuando solicite ***"Press RETURN"*** para la configuración inicial.**  
 > **NOTA2: Al finalizar el script reinicia automáticamente el server. Confirmar mediante un ping.**  
 28. Luego del reboot loguearse nuevamente con Putty.
 
@@ -78,7 +78,7 @@ ___
 32. Abrir otra ventana con Putty.
 33. `cd /media/proyectos/Comfueg/docker`
 34. `sudo sh mysql2.sh`
-35. `exit` y luego `enter` en la segunda ventana
+35. Cuando finaliza el punto 34 tipear `exit` y luego `enter` en la segunda ventana.
 ___
 
 ## Descargar backup y restaurar
