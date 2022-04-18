@@ -10,7 +10,7 @@
 ___
 
 ## Instalación Alpine
-1.  Bootear desde medio removible con el Alpine Linux. Loguearse con el usuario: root
+1.  Bootear desde medio removible con el Alpine Linux. Loguearse con el usuario: `root`
 2.  Correr: `setup-alpine`
 3.  Select Keyboard: `latam`, variante: `latam`
 4.  LocalHost: `alpine-slam`
@@ -21,7 +21,7 @@ ___
 9.  Si existen mas interfaces seleccionar: `done` y luego: `no`
 10. DNS domain name: `enter`
 11. DNS nameserver: `10.10.0.26`
-12.  Ingresar Password. NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.
+12.  Ingresar Password. **NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.**
 13. Timezone: `America`
 14. Sub_timezone: `Buenos_Aires`
 15. Proxy URL: `enter`
@@ -35,8 +35,8 @@ ___
 ___
 
 ## Descargar proyecto
-22. Ingresar con root y contraseña seteada en el punto 12 anterior.
-23. Crear la carpeta donde descargaremos el proyecto, para lo cual, tipear cada uno de los comandos en orden y luego dar `enter`:
+22. Ingresar con `root` y contraseña seteada en el punto 12 anterior.
+23. Crear la carpeta y descargar el proyecto. Tipear cada uno de los comandos en orden y luego dar `enter`:
 > `mkdir /media/proyectos`  
 > `cd /media/proyectos`  
 > `apk add git`  
@@ -47,13 +47,13 @@ ___
 ## Habilitar ssh y crear usuario para acceso.
 24. `cd Comfueg/docker`
 25. `sh install-ssh.sh`
-    a.  ATENCION: Escribir para el usuario soporte. Mantenerla segura y a resguardo.
+> **ATENCION: Escribir password para el usuario soporte. Mantenerla segura y a resguardo.**
 26. Pasos para la comprobación de que funcionan los permisos sudo:
-> a. Iniciar conexión con Putty (IP 10.10.0.245 puerto 2233)
-> b. Login con las credenciales de soporte
-> c. Correr el siguiente comando: `sudo apk update`
-> d. Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).
-> e. Si corre sin ningún error de sudo que es que todo está OK.
+> a. Iniciar conexión con Putty (IP 10.10.0.245 puerto 2233)  
+> b. Login con las credenciales de soporte  
+> c. Correr el siguiente comando: `sudo apk update`  
+> d. Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).  
+> e. Si corre sin ningún error de sudo que es que todo está OK.  
 ___
 
 ## Conclusiones:
