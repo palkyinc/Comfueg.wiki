@@ -55,7 +55,7 @@ ___
 > c. Correr el siguiente comando: `sudo apk update`  
 > d. Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).  
 > e. Si corre sin ningún error de sudo que es que todo está OK.  
-####Aclaraciones:  
+#### Importante:  
 > * **A partir de ahora todo se puede trabajar a través de PuTTY. No usar mas la consola con teclado y monitor. Ventaja adicional, se puede hacer copia y pega en la consola PuTTy. Para pegar en Putty se debe utilizar "shift" + "INS".**  
 > * **El usuario root no tiene permisos para conectarse por PuTTy, solo por consola. Al conectarse por Putty se deberá usar el usuario soporte.**  
 ___
