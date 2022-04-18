@@ -1,5 +1,5 @@
 
-## Requisitos
+## Prerrequisitos
 
 - Computadora/servidor
 - Alpine Linux instalable. CD, DVD o pendrive. <https://dl-cdn.alpinelinux.org/alpine/v3.12/releases/x86_64/alpine-extended-3.12.0-x86_64.iso>
@@ -36,7 +36,7 @@ ___
 ___
 
 ## Descargar proyecto
-22. Ingresar con `root` y contraseña seteada en el punto 12 anterior.
+22. Ingresar con `root` y contraseña seteada en el punto 12.
 23. Crear la carpeta y descargar el proyecto. Tipear cada uno de los comandos en orden y luego dar `enter`:
 > `mkdir /media/proyectos`  
 > `cd /media/proyectos`  
@@ -45,20 +45,19 @@ ___
 > `sudo chmod -Rf ugo+rw Comfueg`  
 ___
 
-## Habilitar ssh y crear usuario para acceso.
+## Habilitar ssh y crear usuario "soporte" para acceso.
 24. `cd Comfueg/docker`
 25. `sh install-ssh.sh`
-> **ATENCIÓN: Escribir password para el usuario soporte. Mantenerla segura y a resguardo.**
+> **NOTA: Cuando lo solicite, escribir password para el usuario "soporte". Mantenerla segura y a resguardo.**
 26. Pasos para la comprobación de que funcionan los permisos sudo:
 > a. Iniciar conexión con Putty (IP 10.10.0.245 puerto 2233)  
 > b. Login con las credenciales de soporte (punto 25).  
 > c. Correr el siguiente comando: `sudo apk update`  
 > d. Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).  
 > e. Si corre sin ningún error de sudo que es que todo está OK.  
-
-** Conclusiones:**
-* A partir de ahora todo se puede trabajar a través de PuTTY. No usar mas la consola con teclado y monitor. Ventaja adicional, se puede hacer copia y pega en la consola PuTTy. Para pegar en Putty se debe utilizar **"shift" + "INS"**.
-* El usuario root no tiene permisos para conectarse por PuTTy, solo por consola. Al conectarse por Putty se deberá usar el usuario soporte.
+> ** Conclusiones:**  
+> * **A partir de ahora todo se puede trabajar a través de PuTTY. No usar mas la consola con teclado y monitor. Ventaja adicional, se puede hacer copia y pega en la consola PuTTy. Para pegar en Putty se debe utilizar **"shift" + "INS"**.  
+> * **El usuario root no tiene permisos para conectarse por PuTTy, solo por consola. Al conectarse por Putty se deberá usar el usuario soporte.**  
 ___
 
 ## Habilitar Firewall
