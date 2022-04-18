@@ -1,12 +1,12 @@
 
-##Requisitos
+## Requisitos
 
--Computadora/servidor
--Alpine Linux instalable. CD, DVD o pendrive. https://dl-cdn.alpinelinux.org/alpine/v3.12/releases/x86_64/alpine-extended-3.12.0-x86_64.iso
--Conexión a internet
--Putty instalado en PC de Administración
--Cargar mac address del nuevo servidor en los Mikrotiks.
--Piedrabuena0426
+- Computadora/servidor
+- Alpine Linux instalable. CD, DVD o pendrive. https://dl-cdn.alpinelinux.org/alpine/v3.12/releases/x86_64/alpine-extended-3.12.0-x86_64.iso
+- Conexión a internet
+- Putty instalado en PC de Administración
+- Cargar mac address del nuevo servidor en los Mikrotiks.
+- Piedrabuena0426
 ___
 
 ## Instalación Alpine
