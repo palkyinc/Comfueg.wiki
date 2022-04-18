@@ -37,7 +37,7 @@ ___
 ## Descargar proyecto
 22. Ingresar con root y contraseña seteada en el punto 12 anterior.
 23. Crear la carpeta donde descargaremos el proyecto:
- a. mkdir /media/proyectos
+> a.    mkdir /media/proyectos
  b. cd /media/proyectos
  c. apk add git
  d. git clone https://github.com/palkyinc/Comfueg.git
