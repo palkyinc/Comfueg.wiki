@@ -36,7 +36,7 @@ ___
 
 ## Descargar proyecto
 22. Ingresar con root y contraseña seteada en el punto 12 anterior.
-23. Crear la carpeta donde descargaremos el proyecto:
+23. Crear la carpeta donde descargaremos el proyecto, para lo cual, copiar y pegar cada uno de los comandos en orden y luego dar ENTER:
 > `mkdir /media/proyectos`
 > `cd /media/proyectos`
 > `apk add git`
