@@ -7,7 +7,7 @@
 -Putty instalado en PC de Administración
 -Cargar mac address del nuevo servidor en los Mikrotiks.
 -Piedrabuena0426
-
+___
 
 ## Instalación Alpine
 1.  Bootear desde medio removible con el Alpine Linux. Loguearse con el usuario: root
