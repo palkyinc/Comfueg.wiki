@@ -45,24 +45,27 @@ ___
 ___
 
 ## Habilitar ssh y crear usuario para acceso.
-24. cd Comfueg/docker
-25. sh install-ssh.sh
-    a.  ATENCION: Escribir para el usuario soporte. Mantenerga segura y a resguardo.
-26. Comporbacion de que funcionan los permisos sudo:
-    a.  iniciar conexion con Putty (IP 10.10.0.245 puerto 2233)
-    b.  login con las credenciales de soporte
-    c.  corre el siguiente comando: sudo apk update
-    d.  Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).
-    e.  Si corre sin ningun error de sudo que es que todo está OK.
+24. `cd Comfueg/docker`
+25. `sh install-ssh.sh`
+    a.  ATENCION: Escribir para el usuario soporte. Mantenerla segura y a resguardo.
+26. Pasos para la comprobación de que funcionan los permisos sudo:
+> a. Iniciar conexión con Putty (IP 10.10.0.245 puerto 2233)
+> b. Login con las credenciales de soporte
+> c. Correr el siguiente comando: `sudo apk update`
+> d. Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).
+> e. Si corre sin ningún error de sudo que es que todo está OK.
+___
+
 ## Conclusiones:
-    a.  A partir de ahora todo se puede trabajar a traves de PuTTY. No usar mas la consola con teclado y monitor. Ventaja adicional, se puede hacer copia y pega en la consola PuTTy. Para pegar en Putty se debe utilizar "shift" + "INS".
-    b.  El usuario root no tiene permisos para conectarse por PuTTy, solo por consola. hay que usar el usuario soporte.
+* A partir de ahora todo se puede trabajar a traves de PuTTY. No usar mas la consola con teclado y monitor. Ventaja adicional, se puede hacer copia y pega en la consola PuTTy. Para pegar en Putty se debe utilizar "shift" + "INS".
+* El usuario root no tiene permisos para conectarse por PuTTy, solo por consola. hay que usar el usuario soporte.
+___
 
 ## Habilitar Firewall
-27. sudo sh /media/proyectos/Comfueg/docker/install-awall.sh
-    NOTA: Presionar ENTER cuando solicite "Press RETURN" para la configuracion inicial.
-    NOTA2: al finalizar el script reinicia automaticamente el server. Confirmar mediante un ping.
-28. Luego del reboot loguearse segun punto 26. 
+27. `sudo sh /media/proyectos/Comfueg/docker/install-awall.sh`
+> NOTA: Presionar ENTER cuando solicite ***"Press RETURN"*** para la configuración inicial.
+> NOTA2: al finalizar el script reinicia automáticamente el server. Confirmar mediante un ping.
+28. Luego del reboot loguearse según punto 26. 
 
 ## Crear las imagenes y contenedores de Docker
 29. cd /media/proyectos/Comfueg/docker
