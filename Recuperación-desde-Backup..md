@@ -13,14 +13,14 @@ ___
 1.  Bootear desde medio removible con el Alpine Linux. Loguearse con el usuario: `root`
 2.  Correr: `setup-alpine`
 3.  Select Keyboard: `latam`, variante: `latam`
-4.  LocalHost: `alpine-slam`
+4.  LocalHost: `alpine-slam`, DCP: `dcp-alpine-slam`
 5.  Inicializar eth0: `enter`
-6.  IP: `10.10.0.245`
+6.  IP: `10.10.0.245`, DCP: `10.10.0.244`
 7.  Netmask: `255.255.0.0`
-8.  Gateway: `10.10.0.26`
+8.  Gateway: `10.10.0.20`
 9.  Si existen mas interfaces seleccionar: `done` y luego: `no`
 10. DNS domain name: `enter`
-11. DNS nameserver: `10.10.0.26`
+11. DNS nameserver: `10.10.0.20`
 12.  Ingresar Password. 
 > **NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.**
 13. Timezone: `America`
