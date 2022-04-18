@@ -37,11 +37,11 @@ ___
 ## Descargar proyecto
 22. Ingresar con root y contraseña seteada en el punto 12 anterior.
 23. Crear la carpeta donde descargaremos el proyecto:
->    mkdir /media/proyectos
->    cd /media/proyectos
->    apk add git
->    git clone https://github.com/palkyinc/Comfueg.git
->    sudo chmod -Rf ugo+rw Comfueg
+`mkdir /media/proyectos`
+`cd /media/proyectos`
+`apk add git`
+`git clone https://github.com/palkyinc/Comfueg.git`
+`sudo chmod -Rf ugo+rw Comfueg`
 ___
 
 ## Habilitar ssh y crear usuario para acceso.
