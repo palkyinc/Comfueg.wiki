@@ -21,7 +21,8 @@ ___
 9.  Si existen mas interfaces seleccionar: `done` y luego: `no`
 10. DNS domain name: `enter`
 11. DNS nameserver: `10.10.0.26`
-12.  Ingresar Password. **NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.**
+12.  Ingresar Password. 
+> **NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.**
 13. Timezone: `America`
 14. Sub_timezone: `Buenos_Aires`
 15. Proxy URL: `enter`
@@ -30,7 +31,7 @@ ___
 18. Which SSH server: `enter`
 19. Which disk: `sda`
 20. How would you like use it?: `sys`
-    NOTA: si se realizan preguntas ***"Proceed anyway?"*** responder con `y` y `enter`.
+> **NOTA: si se realizan preguntas ***"Proceed anyway?"*** responder con `y` y `enter`.**  
 21. retirar el disco/pendrive de instalación. Tipear `reboot` y `enter`
 ___
 
