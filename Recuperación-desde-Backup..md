@@ -11,37 +11,37 @@ ___
 
 ## Instalación Alpine
 1.  Bootear desde medio removible con el Alpine Linux. Loguearse con el usuario: root
-2.  Correr: setup-alpine
-3.  Select Keyboard: latam, variante: latam
-4.  LocalHost: alpine-slam
-5.  Inicializar eth0: enter
-6.  IP: 10.10.0.245
-7.  Netmask: 255.255.0.0
-8.  Gateway: 10.10.0.26
-9.  Si existen mas interfaces seleccionar: done y luego: no
-10. DNS domain name: enter
-11. DNS nameserver: 10.10.0.26
-12.  Ingresar Pass. NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.
-13. Timezone: America
-14. Sub_timezone: Buenos_Aires
-15. Proxy URL: enter
-16. NTP client: enter
-17. Enter mirror number: r
-18. Which SSH server: enter
-19. Which disk: sda
-20. How would you like use it?: sys. 
-    NOTA: si se realizan preguntas "Proceed anyway?" responder con "y" y "enter".
-21. retirar el disco/pendrive de instalación. Tipear "reboot" y "enter"
+2.  Correr: `setup-alpine`
+3.  Select Keyboard: `latam`, variante: `latam`
+4.  LocalHost: `alpine-slam`
+5.  Inicializar eth0: `enter`
+6.  IP: `10.10.0.245`
+7.  Netmask: `255.255.0.0`
+8.  Gateway: `10.10.0.26`
+9.  Si existen mas interfaces seleccionar: `done` y luego: `no`
+10. DNS domain name: `enter`
+11. DNS nameserver: `10.10.0.26`
+12.  Ingresar Password. NOTA: el password será el del usuario root. Anotarlo de manera clara y guardarlo en un lugar seguro.
+13. Timezone: `America`
+14. Sub_timezone: `Buenos_Aires`
+15. Proxy URL: `enter`
+16. NTP client: `enter`
+17. Enter mirror number: `r`
+18. Which SSH server: `enter`
+19. Which disk: `sda`
+20. How would you like use it?: `sys`
+    NOTA: si se realizan preguntas ***"Proceed anyway?"*** responder con `y` y `enter`.
+21. retirar el disco/pendrive de instalación. Tipear `reboot` y `enter`
 ___
 
 ## Descargar proyecto
 22. Ingresar con root y contraseña seteada en el punto 12 anterior.
-23. Crear la carpeta donde descargaremos el proyecto, para lo cual, copiar y pegar cada uno de los comandos en orden y luego dar ENTER:
-> `mkdir /media/proyectos`
-> `cd /media/proyectos`
-> `apk add git`
-> `git clone https://github.com/palkyinc/Comfueg.git`
-> `sudo chmod -Rf ugo+rw Comfueg`
+23. Crear la carpeta donde descargaremos el proyecto, para lo cual, tipear cada uno de los comandos en orden y luego dar `enter`:
+> `mkdir /media/proyectos`  
+> `cd /media/proyectos`  
+> `apk add git`  
+> `git clone https://github.com/palkyinc/Comfueg.git`  
+> `sudo chmod -Rf ugo+rw Comfueg`  
 ___
 
 ## Habilitar ssh y crear usuario para acceso.
