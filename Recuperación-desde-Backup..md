@@ -32,7 +32,7 @@ ___
 19. Which disk: `sda`
 20. How would you like use it?: `sys`
 > **NOTA: si se realizan preguntas ***"Proceed anyway?"*** responder con `y` y `enter`.**  
-21. retirar el disco/pendrive de instalación. Tipear `reboot` y `enter`
+21. Retirar el disco/pendrive de instalación. Tipear `reboot` y `enter`
 ___
 
 ## Descargar proyecto
@@ -42,7 +42,7 @@ ___
 > `cd /media/proyectos`  
 > `apk add git`  
 > `git clone https://github.com/palkyinc/Comfueg.git`  
-> `sudo chmod -Rf ugo+rw Comfueg`  
+> `chmod -Rf ugo+rw Comfueg`  
 ___
 
 ## Habilitar ssh y crear usuario "soporte" para acceso.
