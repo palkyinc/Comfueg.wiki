@@ -47,13 +47,14 @@ ___
 ## Habilitar ssh y crear usuario para acceso.
 24. `cd Comfueg/docker`
 25. `sh install-ssh.sh`
-> **ATENCION: Escribir password para el usuario soporte. Mantenerla segura y a resguardo.**
+> **ATENCIÓN: Escribir password para el usuario soporte. Mantenerla segura y a resguardo.**
 26. Pasos para la comprobación de que funcionan los permisos sudo:
 > a. Iniciar conexión con Putty (IP 10.10.0.245 puerto 2233)  
 > b. Login con las credenciales de soporte (punto 25).  
 > c. Correr el siguiente comando: `sudo apk update`  
 > d. Solicitará que se ingrese la contraseña sudo que la misma de soporte (punto 25).  
 > e. Si corre sin ningún error de sudo que es que todo está OK.  
+
 ** Conclusiones:**
 * A partir de ahora todo se puede trabajar a través de PuTTY. No usar mas la consola con teclado y monitor. Ventaja adicional, se puede hacer copia y pega en la consola PuTTy. Para pegar en Putty se debe utilizar **"shift" + "INS"**.
 * El usuario root no tiene permisos para conectarse por PuTTy, solo por consola. Al conectarse por Putty se deberá usar el usuario soporte.
@@ -61,8 +62,8 @@ ___
 
 ## Habilitar Firewall
 27. `sudo sh /media/proyectos/Comfueg/docker/install-awall.sh`
-> NOTA: Presionar ENTER cuando solicite ***"Press RETURN"*** para la configuración inicial.
-> NOTA2: al finalizar el script reinicia automáticamente el server. Confirmar mediante un ping.
+> **NOTA: Presionar ENTER cuando solicite ***"Press RETURN"*** para la configuración inicial.**  
+> **NOTA2: Al finalizar el script reinicia automáticamente el server. Confirmar mediante un ping.**  
 28. Luego del reboot loguearse nuevamente con Putty.
 
 ## Crear las imagenes y contenedores de Docker
@@ -76,32 +77,18 @@ ___
 > **NOTA: Al observar la línea: ***"ready for connections. Version: '8.0.25'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL."*** Continuar con el punto 32.**
 32. Abrir otra ventana con Putty.
 33. `cd /media/proyectos/Comfueg/docker`
-33. `sudo sh mysql2.sh`
-34. `exit` y luego `enter` en la segunda ventana
+34. `sudo sh mysql2.sh`
+35. `exit` y luego `enter` en la segunda ventana
 ___
 
 ## Descargar backup y restaurar
-35. sudo docker-compose up -d
-36. sudo unzip -P TuClave rclone.zip -d rclone/
-    NOTA: Reemplazar TuClave por la password.
-36. sudo docker exec -it slam-php-apache sh
-37. cd app
-38. composer update
-39. php artisan palky:syncGdrive DOWN
-    ls storage/app/Comfueg-SLAM/
-40. php artisan palky:restoreBkpSlam -f NombreDelArchivo.zip
-    NOTA:    
-
-## Rest Resources
-- GET /panelTest/ip
-- GET /allPanels
-- GET /adminControlPanelNodos
-- GET /Cliente/id
-- GET /CodigoDeArea/{id}
-- GET /CodigoDeArea/ (todos los codigos)
-- GET /CodigoDeArea/Codigo/{codigo} (todos los codigos)
-- GET /ContractTypes (todos los tipos de contrato)
-- GET /Sesssion/{id}
-- PUT /Session
-- DELETE /Session/{id}
-- GET /SessionDeleteAll
+36. `sudo docker-compose up -d`
+37. `sudo unzip -P TuClave rclone.zip -d rclone/`
+> **NOTA: Reemplazar TuClave por la password.**
+38. `sudo docker exec -it slam-php-apache sh`
+39. `cd app`
+40. `composer update`
+41. `php artisan palky:syncGdrive DOWN`
+42. `ls storage/app/Comfueg-SLAM/`
+43. `php artisan palky:restoreBkpSlam -f NombreDelArchivo.zip`
+> **NOTA:**
