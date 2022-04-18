@@ -32,15 +32,17 @@ ___
 20. How would you like use it?: sys. 
     NOTA: si se realizan preguntas "Proceed anyway?" responder con "y" y "enter".
 21. retirar el disco/pendrive de instalación. Tipear "reboot" y "enter"
+___
 
 ## Descargar proyecto
 22.  Ingresar con root y contraseña seteada en el punto 12 anterior.
 23.  Crear la carpeta donde descargaremos el proyecto:
-    a.mkdir /media/proyectos
-    b.cd /media/proyectos
-    c.apk add git
-    d.git clone https://github.com/palkyinc/Comfueg.git
-    e.sudo chmod -Rf ugo+rw Comfueg
+    a. mkdir /media/proyectos
+    b. cd /media/proyectos
+    c. apk add git
+    d. git clone https://github.com/palkyinc/Comfueg.git
+    e. sudo chmod -Rf ugo+rw Comfueg
+___
 
 ## Habilitar ssh y crear usuario para acceso.
 24. cd Comfueg/docker
