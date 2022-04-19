@@ -92,4 +92,5 @@ ___
 42. `ls storage/app/Comfueg-SLAM/`
 43. `php artisan palky:restoreBkpSlam -f NombreDelArchivo.zip`
 > **NOTA: Reemplazar ***"NombreDelArchivo.zip"*** con el archivo mas nuevo de los listados en el punto 42.**  
-> **NOTA 2: La base de datos de Aircontrol se deberá restaurar de manera manual**
+44. `chmod -Rf ugo+rw /app`
+> **NOTA FINAL: La base de datos de Aircontrol se deberá restaurar de manera manual**
