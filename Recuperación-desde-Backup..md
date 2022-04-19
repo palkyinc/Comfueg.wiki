@@ -81,7 +81,7 @@ ___
 35. Cuando finaliza el punto 34 tipear `exit` y luego `enter` en la segunda ventana.
 ___
 
-## Descargar backup y restaurar
+## Descargar backup de la nube y restaurar Archivos y bases de datos.
 36. `sudo docker-compose up -d`
 37. `sudo unzip -P TuClave rclone.zip -d rclone/`
 > **NOTA: Reemplazar TuClave por la password.**
@@ -91,4 +91,5 @@ ___
 41. `php artisan palky:syncGdrive DOWN`
 42. `ls storage/app/Comfueg-SLAM/`
 43. `php artisan palky:restoreBkpSlam -f NombreDelArchivo.zip`
-> **NOTA:**
+> **NOTA: reemplazar ***"NombreDelArchivo.zip"*** con el archivo mas nuevo de los listados en el punto 42.**
+> **NOTA2:La base de datos de Aircontrol se deberá restarurar de manera manual**
