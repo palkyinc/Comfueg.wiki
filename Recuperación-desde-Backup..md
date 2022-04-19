@@ -91,5 +91,5 @@ ___
 41. `php artisan palky:syncGdrive DOWN`
 42. `ls storage/app/Comfueg-SLAM/`
 43. `php artisan palky:restoreBkpSlam -f NombreDelArchivo.zip`
-> **NOTA: reemplazar ***"NombreDelArchivo.zip"*** con el archivo mas nuevo de los listados en el punto 42.**
+> **NOTA: reemplazar ***"NombreDelArchivo.zip"*** con el archivo mas nuevo de los listados en el punto 42.**  
 > **NOTA2:La base de datos de Aircontrol se deberá restarurar de manera manual**
