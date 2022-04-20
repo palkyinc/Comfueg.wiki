@@ -1,4 +1,8 @@
-# Organización de los datos
+# Instructivo
+### Destinatarios: cualquier persona que interactúe con el sistema
+### Tiempo de Lectura: 5 min.
+
+
 
 Los datos se encuentran almacenados en la base de datos MySQL. La organización en su interior es de manera relacional, y esto significa que los datos se encuentran normalizados. Por ejemplo, los datos para construir una dirección son calle, altura, y ciudad. La calle y la ciudad son datos que pueden ser utilizados por otras direcciones, entonces dentro de la dirección no se guardará el nombre de la calle sino el numero ID que identifica a la calle elegida entre todas las calles, esto genera:
 + Evitar errores de tipeo de los nombres de calle
@@ -41,4 +45,4 @@ El resto de los datos utilizan estos datos basicos para formarse, por ejemplo:
 + Planes de: **Dispositivos**
 + Contratos de: **Clientes, direcciones, equipos, dispositivos, planes**
 
-Así es que para cargar un nuevo contrato se necesita tenes al Cliente previamente cargado en la tabla de cliente, lo mismo que la dirección, el equipo, el panel (dispositivo) y el plan.
+Así es que para cargar un nuevo contrato se necesita tener al Cliente previamente cargado en la tabla de clientes, lo mismo que la dirección, el equipo, el panel (dispositivo) y el plan.

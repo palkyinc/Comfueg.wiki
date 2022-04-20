@@ -1,4 +1,7 @@
-## Rest Resources
+# Información Técnica
+### Destinatarios: Personal Técnico
+### Tiempo de lextura: 5min.
+
 - GET /panelTest/ip | datos de panel
 - GET /allPanels | sitio, hostname e ip de todos los paneles activos.
 - GET /Cliente/id | nombre, apellido, telefono y celular (con provincia del Código de área), email.
