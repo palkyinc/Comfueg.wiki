@@ -3,4 +3,4 @@ Bienvenido a la Wiki!
 ##
 
 ### Información Técnica
- + [Recuperacion desde Backup](https://github.com/palkyinc/Comfueg/wiki/Recuperaci%C3%B3n-desde-Backup)
+ + [Recuperacion desde Backup](https://github.com/palkyinc/Comfueg/wiki/Recuperaci%C3%B3n-desde-Backup.)
