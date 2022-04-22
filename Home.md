@@ -4,11 +4,12 @@
 
 ### Instructivos
 
-+ [Organización de los datos]()
++ [Organización de los datos](https://github.com/palkyinc/Comfueg/wiki/Organizaci%C3%B3n-de-los-datos)
 + [Gateways]()
 + [Proveedores]()
 
 ### Información Técnica
-+ [Información del Backup]()
+
++ [Información del Backup](https://github.com/palkyinc/Comfueg/wiki/Informaci%C3%B3n-del-backup)
 + [Recuperación completa desde Backup](https://github.com/palkyinc/Comfueg/wiki/Recuperaci%C3%B3n-desde-Backup.)
 + [Recursos REST](https://github.com/palkyinc/Comfueg/wiki/Recursos-REST.)

@@ -17,7 +17,7 @@
 + 05.00: Se realizá el Backup diario
 + 05.30: Sincronización de datos hacia Cloud
 
-## Ubicación del archivoa
-+ config/backup.php | Configuración Backup
-+ app/Console/Commands/restoreBkpSlam.php | Comandos para el restore de info
-+ app/Console/Commands/suncGdrive.php | Comandos para la sincromnización a Google Drive
+## Ubicación del archivos
++ config/backup.php | Configuración Backup.
++ app/Console/Commands/restoreBkpSlam.php | Comandos para el restore de archivos y base de datos.
++ app/Console/Commands/suncGdrive.php | Comandos para la sincromnización a Google Drive.

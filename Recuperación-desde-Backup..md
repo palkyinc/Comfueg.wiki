@@ -1,11 +1,15 @@
 
+#### Escenario: Este documento aplica para los casos de contingencia del servidor de SLAM por desastre total de la información.
+#### Destinatarios: Personal técnico.
+#### Tiempo de recuperación con los Prerrequitos cumplidos: 45min.
+___
+
 ## Prerrequisitos
 
-- Computadora/servidor
-- Alpine Linux instalable. CD, DVD o pendrive. <https://dl-cdn.alpinelinux.org/alpine/v3.12/releases/x86_64/alpine-extended-3.12.0-x86_64.iso>
-- Conexión a internet
-- Putty instalado en PC de Administración
-- Cargar mac address del nuevo servidor en los Mikrotiks.
+- Computadora/servidor con monitor y teclado, conectado a la red nodos (VLAN 400).
+- [Alpine Linux](https://dl-cdn.alpinelinux.org/alpine/v3.12/releases/x86_64/alpine-extended-3.12.0-x86_64.iso) instalable. CD, DVD o pendrive. Para crear la unidad booteable utilizar [Rufus](https://rufus.ie/es/).
+- Conexión a internet de la computadora/servidor, por lo cual debe tener cargado el mac address del nuevo servidor en todos los Mikrotiks.
+- [Putty](https://the.earth.li/~sgtatham/putty/0.76/w64/putty-64bit-0.76-installer.msi) instalado en PC de Administración.
 - Piedrabuena0426
 ___
 
@@ -15,7 +19,7 @@ ___
 3.  Select Keyboard: `latam`, variante: `latam`
 4.  LocalHost: `alpine-slam`, DCP: `dcp-alpine-slam`
 5.  Inicializar eth0: `enter`
-6.  IP: `10.10.0.245`, DCP: `10.10.0.244`
+6.  IP: `10.10.0.245`
 7.  Netmask: `255.255.0.0`
 8.  Gateway: `10.10.0.20`
 9.  Si existen mas interfaces seleccionar: `done` y luego: `no`
@@ -93,4 +97,14 @@ ___
 43. `php artisan palky:restoreBkpSlam -f NombreDelArchivo.zip`
 > **NOTA: Reemplazar ***"NombreDelArchivo.zip"*** con el archivo mas nuevo de los listados en el punto 42.**  
 44. `chmod -Rf ugo+rw /app`
-> **NOTA FINAL: La base de datos de Aircontrol se deberá restaurar de manera manual**
+45. Dirigirse a `https://intranet.comfueg:9082`, loguearse con
+> usuario: admincf  
+> contraseña: @dmiN1234
+46. Abrir la sección de "Settings" (engranajes) y luego a "Database Backup"
+47. Seleccionar el backup mas nuevo de la lista y hacer click en restore.
+48. La aplicación se cerrará luego de la restauración de la base de datos. Loguearse nuevamente con las siguientes credenciales:
+> usuario: solover  
+> contraseña: Comfueg0426@  
+Confirmar que se restauró la base de datos correctamente observando paneles y PTPs online.
+
+Fin de documento.
