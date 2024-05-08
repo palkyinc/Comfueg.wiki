@@ -8,8 +8,15 @@
 + [Gateways]()
 + [Proveedores]()
 
+### Tickets
+
++ [Introducción](https://github.com/palkyinc/Comfueg/wiki/ticket-intro)
++ [Títulos](https://github.com/palkyinc/Comfueg/wiki/ticket-titulos)
+
 ### Información Técnica
 
 + [Información del Backup](https://github.com/palkyinc/Comfueg/wiki/Informaci%C3%B3n-del-backup)
 + [Recuperación completa desde Backup](https://github.com/palkyinc/Comfueg/wiki/Recuperaci%C3%B3n-desde-Backup.)
 + [Recursos REST](https://github.com/palkyinc/Comfueg/wiki/Recursos-REST.)
+
+### Glosario

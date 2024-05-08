@@ -1,5 +1,6 @@
 # Instructivo
-### Destinatarios: cualquier persona que interactúe con el sistema
+
+### Destinatarios: Usuarios con rol de Admin, Supervisor, Técnico, Operador, Controller
 ### Tiempo de Lectura: 5 min.
 
 

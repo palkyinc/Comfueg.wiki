@@ -1,5 +1,6 @@
 # Información Técnica
-### Destinatarios: Personal Técnico
+
+### Destinatarios: Usuarios con rol de Admin, Supervisor
 ### Tiempo de lectura: 10 min.
 
 ## Carpetas a las que se le realizan copia de seguridad en la nube:

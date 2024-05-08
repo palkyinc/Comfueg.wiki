@@ -1,5 +1,5 @@
 # Información Técnica
-### Destinatarios: Personal Técnico
+### Destinatarios: Usuarios con rol de Admin
 ### Tiempo de lextura: 5min.
 
 - GET /panelTest/ip | datos de panel

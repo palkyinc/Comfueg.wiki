@@ -1,6 +1,6 @@
 
 #### Escenario: Este documento aplica para los casos de contingencia del servidor de SLAM por desastre total de la información.
-#### Destinatarios: Personal técnico.
+#### Destinatarios: Usuarios con rol de Admin, Supervisor, Técnico, Operador, Controller
 #### Tiempo de recuperación con los Prerrequitos cumplidos: 45min.
 ___
 
