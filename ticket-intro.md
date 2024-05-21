@@ -12,7 +12,7 @@
 
 #### General
 
-+ Para cumplimentar los mobjetivos, esta herramienta debe tomarse como la historia clínica de un paciente en un hospital. El paciente ingresa al nosocomio con una dolencia y se le abre un documento en donde se registra todo su transito, detallando: motivo de ingreso, estudios realizados, medicaciones administradas, conclusiones sobre la forma en la que se resolvió la dolencia. Al salir el paciente recuperado ese documento se agrega a una historia clinica general del paciente que puede ser consultada por otros médicos sin necesidad de hablar con nadie mas ya que la historia clínica estará registrado todo lo necesario.
++ Para cumplimentar los objetivos, esta herramienta debe tomarse como la historia clínica de un paciente en un hospital. El paciente ingresa al nosocomio con una dolencia y se le abre un documento en donde se registra todo su transito, detallando: motivo de ingreso, estudios realizados, medicaciones administradas, conclusiones sobre la forma en la que se resolvió la dolencia. Al salir el paciente recuperado ese documento se agrega a una historia clinica general del paciente que puede ser consultada por otros médicos sin necesidad de hablar con nadie mas ya que la historia clínica estará registrado todo lo necesario.
 
 #### Generación
 
@@ -56,4 +56,4 @@
 
 #### Cierre automaticos de Ticket vencidos
 
-+ Los ticket vencidos y sin actualizaciones son candidatos a ser cerrados ya que no pueden permanecer abiertos indefinidamente. Previo al cierre, el sistema realizará una actualización indicando que en dos dias se cerrará definitivamente de no mediar ninguna actualización. Luego de esto si el problema se reporta nuevamente, se deberá generar un nuevo ticket.
++ Los ticket vencidos y sin actualizaciones son candidatos a ser cerrados ya que no pueden permanecer abiertos indefinidamente. Previo al cierre, el sistema realizará una actualización indicando que en dos dias se cerrará definitivamente de no mediar ninguna actualización. Luego del cierre, si el problema se reporta nuevamente, se deberá generar un nuevo ticket.
