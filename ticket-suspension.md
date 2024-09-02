@@ -20,7 +20,7 @@
 4. Completar ticket con los motivos del corte, quién solicita, etc.
 5. El ticket se asignará automaticamente al usuario que lo está generando.
 6. Agregar usuarios en seguimiento, en caso de ser necesario.
-7. Seleccionar "Craer".
+7. Seleccionar "Crear".
 8. Slam suspenderá la cuenta inmediata y automáticamente a continuación, sin intervención adicional de un Técnico.  
 Nota. Para verificar la suspensión se puede realizar una prueba de contrato, seleccionando "Test/Dashboard" en acciones de Administración de Contratos. Se debe observar "Sin Internet" en la sección de "Internet Perdidos".
 
@@ -35,6 +35,5 @@ Nota. Para verificar la suspensión se puede realizar una prueba de contrato, se
 3. Tildar "Habilitar/Cerrar" y click en "Modificar".
 4. Slam habilitará inmediata y automáticamente a continuación de cerrar el ticket.
 
-### Cierre automático y baja de contrato
-
-    Pasados los 30 dias sin prducirse ni novedades, ni rehabilitación del servicio, Slam cerrará el ticket y dará de baja el contrato. La baja del contrato implica, desprogramación Mac address de la antena cliente de Panel y gateway (Microtik).
+### Cierre automático y baja de contrato  
+Pasados los 30 dias sin prducirse ni novedades, ni rehabilitación del servicio, Slam cerrará el ticket y dará de baja el contrato. La baja del contrato implica, desprogramación Mac address de la antena cliente de Panel y gateway (Microtik).
