@@ -14,6 +14,7 @@
 + [Títulos](https://github.com/palkyinc/Comfueg/wiki/ticket-titulos)
 + [Suspensión por Mora](https://github.com/palkyinc/Comfueg/wiki/ticket-suspension)
 + [Baja de Contrato](https://github.com/palkyinc/Comfueg/wiki/ticket-baja)
++ [Cambio de velocidad](https://github.com/palkyinc/Comfueg/wiki/ticket-cambioVelocidad)
 
 ### Información Técnica
 

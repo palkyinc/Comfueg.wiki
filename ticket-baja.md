@@ -6,6 +6,7 @@
 2. Los pedidos que se realicen entre el dia 11 y el fin de mes quedarán pendientes al primer dia del mes siguiente.
 ### Funciones eliminadas:
 1. Titulo "Baja de Contrato" en la creación de ticket.
+2. Eliminación de Iconos altas y de baja en administración de contratos. Solo estará disponibles para perfiles Admin.
 
 # Baja de Contrato
 
@@ -20,7 +21,7 @@
 5. El ticket se asignará automaticamente al usuario que lo está generando.
 6. Agregar usuarios en seguimiento, en caso de ser necesario.
 7. Seleccionar "Crear".
-8. De acuerdo a las Reglas de Negocio Slam dará de baja el contrato automaticamente entre el día 1 y el día 10 a la 1AM. Se emitirá un email de baja para el asignado y los uauarios en seguimiento. A continuación el ticket de baja será cerrado.
+8. De acuerdo a las Reglas de Negocio, Slam dará de baja el contrato automaticamente entre el día 1 y el día 10 a la 1AM. Se emitirá un email de baja para el asignado y los uauarios en seguimiento. A continuación el ticket de baja será cerrado.
 
 ### Actualización y cierre
 
