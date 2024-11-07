@@ -7,6 +7,7 @@
 + [Organización de los datos](https://github.com/palkyinc/Comfueg/wiki/Organizaci%C3%B3n-de-los-datos)
 + [Gateways]()
 + [Proveedores]()
++ [Ráfagas](https://github.com/palkyinc/Comfueg/wiki/inst-rafagas)
 
 ### Tickets
 

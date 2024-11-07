@@ -17,7 +17,9 @@
 1. Dirigir la navegación a Administración de Contratos.
 2. Buscar contrato por apellido de cliente.
 3. En la columna acciones seleccionar el icono de "Cambio de velocidad". ![Alt Tex](images/dashboard_speed_icon.png "Icono de velocidad.")
-4. Seleccionar usuario asignado. En caso de que el cambio sea a prueba y pendiente de aprobación por parte del cliente, el usuario asignado debe ser el usuario que hace el segimiento. En caso de definitivo debe colocarse uno mismo como usuario asignado.
+4. Seleccionar usuario asignado.
+    + En caso de que el cambio sea a prueba y pendiente de aprobación por parte del cliente, el usuario asignado debe ser quién hace el segimiento.
+    + En caso de definitivo debe colocarse uno mismo, es decir, el usuario creador como usuario asignado.
 5. Seleccionar Plan al cual se cambiará el contrato.
 6. seleccionar alguna de estas dos opciones:
     + "A prueba": Se pasará a la velocidad seleccionada por siete días.
