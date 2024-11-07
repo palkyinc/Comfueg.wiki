@@ -8,7 +8,7 @@
 
 ## Objetivo
 
-    Su función es mejorar la experiencia de navegación mediante el aumento del ancho de banda durante un período de tiempo al iniciar una nueva conexión. La experiencia de navegación del usuario, será que la carga de una página web o el inicio de un video se carga mas rápido.  
+Su función es mejorar la experiencia de navegación mediante el aumento del ancho de banda durante un período de tiempo al iniciar una nueva conexión. La experiencia de navegación del usuario, será que la carga de una página web o el inicio de un video se carga mas rápido.  
 
 ## Variables
 
@@ -18,7 +18,7 @@
 
 ## Funcionamiento
 
-    Suponiendo un abono de 10Mb, si seteamos en Max Burst en 30 segundos, Burst rate en 200% y Burst Threhold en 75%, el mikrotik estará evaluando el consumo de ancho de banda durante 30 segundos, si el consumo promedio es menor 7.5Mb (75%) se activan las ráfagas con un ancho de banda maximo de 20Mb (200%). Por el contrario, si el promedio de consdumo es mayor a 7.5Mb, es decir, el cliente usa todo el ancho de banda, se desactivan las ráfagas y el máximo ancho de banda será de 10Mb.
+Suponiendo un abono de 10Mb, si seteamos en Max Burst en 30 segundos, Burst rate en 200% y Burst Threhold en 75%, el mikrotik estará evaluando el consumo de ancho de banda durante 30 segundos, si el consumo promedio es menor 7.5Mb (75%) se activan las ráfagas con un ancho de banda maximo de 20Mb (200%). Por el contrario, si el promedio de consdumo es mayor a 7.5Mb, es decir, el cliente usa todo el ancho de banda, se desactivan las ráfagas y el máximo ancho de banda será de 10Mb.
 
 ### Configuración
 
