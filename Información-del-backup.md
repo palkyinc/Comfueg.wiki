@@ -22,3 +22,5 @@
 + config/backup.php | Configuración Backup.
 + app/Console/Commands/restoreBkpSlam.php | Comandos para el restore de archivos y base de datos.
 + app/Console/Commands/suncGdrive.php | Comandos para la sincromnización a Google Drive.
+
+Actualizado el 7-May-24

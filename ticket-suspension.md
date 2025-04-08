@@ -37,3 +37,6 @@ Nota. Para verificar la suspensión se puede realizar una prueba de contrato, se
 
 ### Cierre automático y baja de contrato  
 Pasados los 30 dias sin prducirse ni novedades, ni rehabilitación del servicio, Slam cerrará el ticket y dará de baja el contrato. La baja del contrato implica, desprogramación Mac address de la antena cliente de Panel y gateway (Microtik).
+
+
+Actualizado el 2-Sep-24

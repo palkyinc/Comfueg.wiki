@@ -20,3 +20,5 @@ Esta Configuración se hace individualmente en cada DHCP server de cada gateway.
     - Pass Through: Habilita el paso puerto 53 a traves del gateway para servidor indicado. 
     - External: Habilita el paso del puerto 53 para cualquier cliente Autorizado en el Gateway. 
 6.  La lista de servidores coincide con el orden de los servidores DNS al que consultarán los clientes. 
+
+Actualizado el 30-May-24

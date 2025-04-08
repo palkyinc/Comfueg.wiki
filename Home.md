@@ -1,13 +1,22 @@
 # Bienvenido a la Wiki de SLAM!
 
 ## Tabla de Contenidos
+1. Instructivos - Procedimientos
+2. Tickets
+3. Información Técnica
+4. Glosario
 
-### Instructivos
+### Instructivos - Procedimientos
 
 + [Organización de los datos](https://github.com/palkyinc/Comfueg/wiki/Organizaci%C3%B3n-de-los-datos)
-+ [Gateways]()
++ [Articulos](https://github.com/palkyinc/Comfueg/wiki/inst-articulos)
++ [Equipos]()
 + [Proveedores]()
++ [Gateways]()
 + [Ráfagas](https://github.com/palkyinc/Comfueg/wiki/inst-rafagas)
++ [Editar Cliente](https://github.com/palkyinc/Comfueg/wiki/inst-editarCliente)
++ [Crear Clientes](https://github.com/palkyinc/Comfueg/wiki/inst-crearCliente)
++ [Cambiar Cliente en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarClienteContrato)
 
 ### Tickets
 
@@ -26,3 +35,6 @@
 + [Recursos REST](https://github.com/palkyinc/Comfueg/wiki/Recursos-REST.)
 
 ### [Glosario](https://github.com/palkyinc/Comfueg/wiki/glosario)
+
+
+Actualizado el 2-Feb-25

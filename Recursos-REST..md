@@ -13,3 +13,5 @@
 - DELETE /Session/{id} | borra sesión.
 - GET /SessionDeleteAll
 - GET /ipLibre/{ip} | 
+
+Actualizado el 7-May-24

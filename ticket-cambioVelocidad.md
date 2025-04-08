@@ -41,3 +41,5 @@
 
 ### Cierre automático  
 Pasados los 7 dias sin prducirse cambios o novedades, Slam cerrará el ticket y devolverá la velocidad original al contrato.
+
+Actualizado el 23-Sep-24

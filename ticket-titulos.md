@@ -48,3 +48,5 @@ Por regla del negocio las bajas se realizan entre el día 1 y el día 10 del mes
 ### Alta
 
 + Como un ticket se alimenta de los datos del contrato y un alta no tiene un contrato creado no puede ser cursada con un ticket.
+
+Actualizado el 7-May-24

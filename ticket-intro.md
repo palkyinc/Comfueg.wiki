@@ -57,3 +57,5 @@
 #### Cierre automaticos de Ticket vencidos
 
 + Los ticket vencidos y sin actualizaciones son candidatos a ser cerrados ya que no pueden permanecer abiertos indefinidamente. Previo al cierre, el sistema realizará una actualización indicando que en dos dias se cerrará definitivamente de no mediar ninguna actualización. Luego del cierre, si el problema se reporta nuevamente, se deberá generar un nuevo ticket.
+
+Actualizado el 7-May-24

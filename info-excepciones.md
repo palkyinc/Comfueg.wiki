@@ -36,3 +36,5 @@ Con esta escepción se configura el mac address de una antena cliente en un pane
 1. Dirigirse a Datos/Equipos.
 2. Buscar el equipo mediante Mac Address o IP.
 3. Presionar el botón de "Borrar Excepción" en la zona de Acciones.
+
+Actualizado el 31-May-24

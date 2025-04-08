@@ -27,3 +27,5 @@
 
 1. Cualquier actualización agregada al ticket, o cambio de asignación, o agregado de usuario en seguimiento, no implicartá ninguna modificación en la programación de la baja.
 2. El cierre manual, es decir, tildar el cerrar y luego click en Modificar, cerrará el ticket sin dar de baja el contrato.
+
+Actualizado el 20-Sep-24

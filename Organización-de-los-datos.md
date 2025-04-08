@@ -47,3 +47,5 @@ El resto de los datos utilizan estos datos basicos para formarse, por ejemplo:
 + Contratos de: **Clientes, direcciones, equipos, dispositivos, planes**
 
 Así es que para cargar un nuevo contrato se necesita tener al Cliente previamente cargado en la tabla de clientes, lo mismo que la dirección, el equipo, el panel (dispositivo) y el plan.
+
+Actualizado el 7-May-24

@@ -26,3 +26,5 @@ Suponiendo un abono de 10Mb, si seteamos en Max Burst en 30 segundos, Burst rate
 2. Configurar Max Burst Time, Burst Rate, Burst Threhold. Para no comfigurar ninguna ráfaga completar las tres varialbles con 0.
 3. Hacer click en Modificar.
 4. Una vez completada la operación, se habrán programado las ráfagas en el microtik.
+
+Actualizado el 7-Nov-24
