@@ -1,4 +1,4 @@
-# Instructivo
+# Documento
 
 ### Destinatarios: Usuarios con rol de Admin, Supervisor, Técnico, Operador, Controller
 ### Tiempo de Lectura: 5 min.
@@ -21,7 +21,11 @@ Dos ciudades con los siguientes datos:
  + ID: 2, nombre: Usuhaia
 
 La dirección: Piedrabuena 426, Rio Grande; se guardará en la base de datos de la siguiente manera:
-+ ID:2 (ID de la dirección), calle: 885 (ID de la calle), numero: 426, ciudad: 1 (ID de la ciudad)
+
++ [Campo 1] ID:2 (ID de la dirección)
++ [Campo 2] calle: 885 (ID de la calle)
++ [Campo 3] numero: 426
++ [Campo 4] ciudad: 1 (ID de la ciudad)
 
 Esta es la manera de como los datos quedan Normalizados.
 Supongamos que un operador tiene que cargar 20 direcciones con la calle "Comandante Luis Piedrabuena", es muy posible que comenta errores y no que escrita las 20 veces de manera correcta e iguales. Si luego, se quiere realizar una busqueda de todas las direcciones con la calle "Piedrabuena" las que no estan bien escritas no serán consideradas como coicidencias y se perderán resultados. Con datos normalizados simplemente se buscan todas direcciones donde la calle sea 885. Adicional es redunte escribir 20 veces el nombre de una calle.

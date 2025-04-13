@@ -14,9 +14,12 @@
 + [Proveedores]()
 + [Gateways]()
 + [Ráfagas](https://github.com/palkyinc/Comfueg/wiki/inst-rafagas)
-+ [Editar Cliente](https://github.com/palkyinc/Comfueg/wiki/inst-editarCliente)
 + [Crear Clientes](https://github.com/palkyinc/Comfueg/wiki/inst-crearCliente)
++ [Editar Cliente](https://github.com/palkyinc/Comfueg/wiki/inst-editarCliente)
 + [Cambiar Cliente en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarClienteContrato)
++ [Crear Dirección](https://github.com/palkyinc/Comfueg/wiki/inst-crearDireccion)
++ [Cambiar Dirección en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarDireccionContrato)
++ [Editar Direccion](https://github.com/palkyinc/Comfueg/wiki/inst-editarDireccion)
 
 ### Tickets
 
