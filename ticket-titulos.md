@@ -17,11 +17,11 @@ Por regla del negocio las bajas se realizan entre el día 1 y el día 10 del mes
 
 + Debe completarse con este título cuando el contrato no puede navegar en ningún sitio y desde ningún dispositivo.
 
-### Cambio de Velocidad
+### Cambio de Velocidad (*)
 
-+ Se utiliza cambiar el ancho de banda contratado. Se debe indicar si el cambio es a prueba, de ser así, será por una semana, pasado la semana y de no mediar ninguna actualización se volverá al ancho de banda original. En caso de ser definitivo el cambio, el ticket se cerrará inmediatamente.
++ Se utiliza cambiar el ancho de banda contratado. Se debe indicar si el cambio es a prueba, de ser así, será por una semana, pasado la semana y de no mediar ninguna actualización se volverá al ancho de banda original. En caso de ser definitivo el cambio, el ticket se cerrará inmediatamente. 
 
-### Suspención por Mora
+### Suspención por Mora (*)
 
 + Se interrumpe la navegacíon sin desprogramar la antena cliente como si ocurre en la baja. El contrato aparecerá como "Suspendido". Para rehabilitar la suspención por mora se debe actualizar el ticket original con el pedido, NO se debe crear un ticket nuevo con el título "Reconexión de Contrato". Al cabo de 30 dias, de no mediar ninguna actualización, se procede a la baja del contrato y al cierre del ticket.
 
@@ -33,11 +33,11 @@ Por regla del negocio las bajas se realizan entre el día 1 y el día 10 del mes
 
 + Un contrato con estado de baja y que el cliente quiere reactivar nuevamente. 
 
-### Cambio de Panel/Mudanza
+### Mudanza
 
 + Un contrato que cambia de locación. En este ticket se debe, cambiar panel de corresponder, la dirección y la geolocalización.
 
-### Cambio de Titularidad
+### Cambio de Titularidad (*)
 
 + Contrato en el que cambia en titular, o mejor dicho, cuando cambia el Genesys ID. Si el titular cambia pero Genesys ID no, NO se debe cargar ticket, simplente se ingresa en Datos | Clientes, se busca el cliente, se elige editar y se cambia el nombre.
 
@@ -45,8 +45,22 @@ Por regla del negocio las bajas se realizan entre el día 1 y el día 10 del mes
 
 + Todo pedido sobre un contrato de WISPRO, sin importar el tipo que sea. NOTA: El contrato será "Sin Contrato".
 
+### Cambio de Panel (*)
+
++ Cambio por baja señal, radios interfiriendo. En caso de mudanza, se debe abrir el ticket de mudanza y al momento de implmentar el cambio se realiza el cambio de Panel.
+
+### Cambio de Equipo (*)
+
++ Por necesidad de cambio de equipo de cliente, por problemas de alcance, mal funcionamiento, etc.
+
+### Cambio de Dirección (*)
+
++ Complementario al ticket de mudanza. Al realizar un cambio dirección automaticamente abrirá un ticket de cambio de dirección, registrará el cambio y lo cerrará.
+
 ### Alta
 
 + Como un ticket se alimenta de los datos del contrato y un alta no tiene un contrato creado no puede ser cursada con un ticket.
 
-Actualizado el 7-May-24
+(*) Ticket Automatico: Estos titulos no se pueden seleccionar al crear manualmente un ticket.
+
+Actualizado el 28-Abr-25

@@ -20,6 +20,7 @@
 + [Crear Dirección](https://github.com/palkyinc/Comfueg/wiki/inst-crearDireccion)
 + [Cambiar Dirección en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarDireccionContrato)
 + [Editar Direccion](https://github.com/palkyinc/Comfueg/wiki/inst-editarDireccion)
++ [Cambiar Panel en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarPanel)
 
 ### Tickets
 
