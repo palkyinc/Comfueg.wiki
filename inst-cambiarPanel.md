@@ -10,8 +10,8 @@
 
 Se presenta alguna de las siguientes condiciones:  
 
-+ Un contrato presenta niveles de bajos de radioenlace por fuera de banda de -60dB y -70dB.
-+ Un contrato presenta radios en el mismo canal interfiriendo. Se opta por el cambio a otro panel el mismo nodo y no cambiar el canel en el panel.
++ Un contrato presenta niveles bajos de radioenlace por fuera de la banda de -60dB y -70dB.
++ Un contrato presenta radios en el mismo canal interfiriendo. Se opta por el cambio a otro panel el mismo nodo y no cambiar el canal en el panel.
 + Mudanza del contrato, un cambio de dirección probablemente incluye un cambio de Panel.
 
 ## Procedimiento
@@ -22,13 +22,13 @@ Se presenta alguna de las siguientes condiciones:
 3. Seleccionar el icono de Editar.  
 4. A la derecha del cuadro de datos de Panel se encuentra el campo de selección de nuevo panel.  
 5. Hacer click en "Cambiar" se producirá:  
-    + Agrega Mac Address en el nuevo panel.
+    + Agrega Mac Address de antena cliente en el nuevo panel.
     + Se crea ticket de cambio de panel.
     + NOTA: EL cambio en la antena cliente se debe hacer de manera manual.
 
 ### Confirmar el cambio.
 1. Si el cambio de antena cliente es exitoso, se debe dejar vencer el ticket, en el cierre se producirá:  
-    + Borrado del Mac Addres dn la antena cliente del panel anterior.
+    + Borrado del Mac Addres de la antena cliente del panel anterior.
     + Se cerrará automaticamente el ticket.
     + NOTA: En caso de que el cambio no sea definitivo no dejar vencer el ticket porque la antena cliente quedará desasociada.  
 
