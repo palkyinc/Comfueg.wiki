@@ -21,6 +21,7 @@
 + [Cambiar Dirección en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarDireccionContrato)
 + [Editar Direccion](https://github.com/palkyinc/Comfueg/wiki/inst-editarDireccion)
 + [Cambiar Panel en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarPanel)
++ [Cambiar Equipo en Contrato](https://github.com/palkyinc/Comfueg/wiki/inst-cambiarEquipo)
 
 ### Tickets
 
