@@ -3,7 +3,7 @@
 ### Tiempo de Lectura: 5 min
 ### Reglas del Negocio: N/A.
 ### Funciones eliminadas: N/A
-### Pre requisitos: Los Mac Address usar para cambio de equipo para deben haber sido cargados previamente en la seccionde equipos.
+### Pre requisitos: Los Mac Address ha usar para cambio de equipo, deben haber sido cargados previamente en la seccion de equipos.
 
 # Cambio de Equipo
 

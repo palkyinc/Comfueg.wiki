@@ -16,12 +16,12 @@
 
 1. Dirigir la navegacion a Administración de Contratos.
 2. Buscar cliente que solicitó baja por apellido.
-3. En la columna acciones seleccionar el icono de "Suspender por Mora". ![Alt Tex](images/cross_delete_remove_cancel_icon.png "Icono de baja.")
+3. En la columna acciones seleccionar el icono de "Baja". ![Alt Tex](images/cross_delete_remove_cancel_icon.png "Icono de baja.")
 4. Completar ticket con los motivos de la baja, quién solicita, etc.
 5. El ticket se asignará automaticamente al usuario que lo está generando.
 6. Agregar usuarios en seguimiento, en caso de ser necesario.
 7. Seleccionar "Crear".
-8. De acuerdo a las Reglas de Negocio, Slam dará de baja el contrato automaticamente entre el día 1 y el día 10 a la 1AM. Se emitirá un email de baja para el asignado y los uauarios en seguimiento. A continuación el ticket de baja será cerrado.
+8. De acuerdo a las Reglas de Negocio, Slam dará de baja el contrato automaticamente entre el día 1 y el día 10 a la 1AM. Se emitirá un email de baja para el asignado y los usuarios en seguimiento. A continuación el ticket de baja será cerrado.
 
 ### Actualización y cierre
 
